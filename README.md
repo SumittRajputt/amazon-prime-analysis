@@ -1,68 +1,115 @@
-# 📊 Amazon Prime Video Content Analysis
+# Amazon Prime Video — Content & Business Analytics
 
-## 🚀 Project Overview
+**Exploratory Data Analysis | Python | Business Intelligence | Content Strategy**
 
-This project performs an in-depth Exploratory Data Analysis (EDA) on Amazon Prime Video’s content dataset to uncover patterns in content quality, popularity, genre trends, and the impact of actors and directors.
+## Project Overview
 
----
+This project explores an Amazon Prime Video content dataset using exploratory data analysis (EDA) to identify catalogue trends, genre performance, content quality, popularity and relationships between talent and content performance.
 
-## 🎯 Business Objective
+The objective is to translate raw entertainment data into meaningful insights that can support data-driven content strategy.
 
-* Analyze content distribution and trends
-* Evaluate content quality using IMDb ratings
-* Understand relationship between popularity and performance
-* Identify high-performing genres and talent
-* Support data-driven content strategy
+## Business Objectives
 
----
+- Analyze content distribution and historical growth.
+- Evaluate content quality using IMDb ratings.
+- Examine the relationship between popularity and ratings.
+- Identify prominent genres, actors and directors.
+- Discover highly rated content with limited visibility.
+- Develop a content segmentation framework.
 
-## 📂 Project Structure
+## Tools & Technologies
 
+| Category | Technologies |
+| --- | --- |
+| Programming | Python |
+| Data Processing | Pandas, NumPy |
+| Data Visualization | Matplotlib, Seaborn, Plotly |
+| Development Environment | Jupyter Notebook, Google Colab |
+| Version Control | GitHub |
+
+## Project Structure
+
+```text
+amazon-prime-analysis/
+├── Notebook/       # Exploratory analysis notebook
+├── data/
+│   └── raw/        # Original dataset
+├── reports/        # Analytical reports
+├── .gitignore
+└── README.md
 ```
-📁 data        → Dataset files  
-📁 notebooks   → Main analysis notebook  
-📁 reports     → Final insights summary  
-📁 src         → (Optional reusable code)  
-📄 README.md   → Project documentation  
-```
 
----
+## Analytical Methodology
 
-## 📊 Key Insights
+1. Data loading and initial exploration
+2. Data quality assessment and preprocessing
+3. Content distribution and trend analysis
+4. Genre and talent analysis
+5. IMDb rating and popularity analysis
+6. Relationship and correlation analysis
+7. Content performance segmentation
+8. Business insights and recommendations
 
-* 📈 Content volume has increased significantly over time
-* 🎭 Drama and Comedy dominate the platform
-* ⭐ Ratings remain stable despite content growth
-* 🔥 Popularity and ratings show weak correlation
-* 🎬 Talent frequency does not guarantee high quality
-* 💎 Hidden gems exist with low visibility but high ratings
+## Key Findings
 
----
+| Analysis Area | Observation |
+| --- | --- |
+| Content Growth | Content volume increased over the period analyzed. |
+| Genre Distribution | Drama and Comedy were prominent genres in the dataset. |
+| Content Quality | Ratings remained relatively stable despite content growth. |
+| Popularity | Popularity and IMDb ratings exhibited a weak relationship. |
+| Talent Performance | Frequent appearances by actors or directors did not necessarily correspond to higher ratings. |
+| Discovery Opportunities | Some highly rated titles had relatively low popularity. |
 
-## 📌 Final Analysis
+## Content Performance Segmentation
 
-Content can be segmented into:
+The analysis groups content into four performance categories based on IMDb ratings and popularity.
 
-* **Premium** → High rating + high popularity
-* **Hidden Gems** → High rating + low popularity
-* **Overhyped** → Low rating + high popularity
-* **Low Impact** → Low rating + low popularity
+| Segment | Rating | Popularity | Potential Strategy |
+| --- | --- | --- | --- |
+| Premium | High | High | Maintain visibility and engagement |
+| Hidden Gems | High | Low | Improve discovery and recommendations |
+| Overhyped | Low | High | Investigate audience expectations |
+| Low Impact | Low | Low | Review promotional priorities |
 
----
+## Business Recommendations
 
-## 🛠 Tools & Technologies
+- Improve the discoverability of highly rated, low-popularity content.
+- Evaluate content performance using multiple indicators rather than popularity alone.
+- Use genre-level insights to inform content planning.
+- Assess talent performance alongside content quality and audience engagement.
+- Apply content segmentation to support targeted promotional strategies.
 
-* Python (Pandas, NumPy)
-* Matplotlib, Seaborn, Plotly
-* Jupyter / Google Colab
+## Limitations
 
----
+- Findings are specific to the dataset analyzed.
+- IMDb ratings represent an external indicator of audience reception.
+- Popularity does not necessarily represent revenue or profitability.
+- Observed correlations do not establish causation.
 
-## 🚀 View Full Notebook
+## View the Complete Analysis
 
-👉https://nbviewer.org/github/SumittRajputt/amazon-prime-analysis/blob/main/Notebook/Amazon_Data_Analysis_M2%20%281%29.ipynb
----
+[Open the interactive notebook via NBViewer](https://nbviewer.org/github/SumittRajputt/amazon-prime-analysis/blob/main/Notebook/Amazon_Data_Analysis_M2%20%281%29.ipynb)
 
-## 👤 Author
+[Explore the project repository](https://github.com/SumittRajputt/amazon-prime-analysis)
+
+## Skills Demonstrated
+
+- Exploratory Data Analysis
+- Python Programming
+- Data Preprocessing
+- Statistical Analysis
+- Data Visualization
+- Business Analytics
+- Content Segmentation
+- Analytical Storytelling
+
+## Author
 
 **Sumit Kumar**
+
+[GitHub Profile](https://github.com/SumittRajputt)
+
+---
+
+*Transforming raw data into actionable business insights.*
