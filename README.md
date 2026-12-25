@@ -39,6 +39,12 @@ amazon-prime-analysis/
 └── README.md
 ```
 
+## Dataset and Reproducibility
+
+The saved notebook starts with **9,871 title records and 15 columns** and identifies three duplicate rows before preprocessing. Drama and comedy have 4,762 and 2,987 genre assignments respectively in the saved output; a title can belong to multiple genres.
+
+Open the notebook in Jupyter or Colab and run the cells in order. It reads the two CSV files directly from this repository. Install pandas, NumPy, Matplotlib, Seaborn and Plotly if needed. Saved outputs were inspected; the notebook was not rerun during documentation review.
+
 ## Analytical Methodology
 
 1. Data loading and initial exploration
@@ -63,7 +69,7 @@ amazon-prime-analysis/
 
 ## Content Performance Segmentation
 
-The analysis groups content into four performance categories based on IMDb ratings and popularity.
+The notebook uses IMDb score and vote count as a popularity proxy. High rating means a score above 7; high popularity means more than 10,000 votes. Values at or below either threshold are classified as low for that dimension.
 
 | Segment | Rating | Popularity | Potential Strategy |
 | --- | --- | --- | --- |
@@ -86,10 +92,14 @@ The analysis groups content into four performance categories based on IMDb ratin
 - IMDb ratings represent an external indicator of audience reception.
 - Popularity does not necessarily represent revenue or profitability.
 - Observed correlations do not establish causation.
+- Missing IMDb and TMDB scores are filled with their means; missing IMDb votes are replaced with zero. These choices can affect distributions and segment assignments.
+- The saved notebook shows pandas chained-assignment warnings; newer pandas versions may require maintenance.
 
 ## View the Complete Analysis
 
-[Open the interactive notebook via NBViewer](https://nbviewer.org/github/SumittRajputt/amazon-prime-analysis/blob/main/Notebook/Amazon_Data_Analysis_M2%20%281%29.ipynb)
+[Open the analysis notebook on GitHub](Notebook/amazon_prime_eda_project.ipynb) · [View via NBViewer](https://nbviewer.org/github/SumittRajputt/amazon-prime-analysis/blob/main/Notebook/amazon_prime_eda_project.ipynb)
+
+[Read the final analysis report](reports/final_report.md)
 
 [Explore the project repository](https://github.com/SumittRajputt/amazon-prime-analysis)
 
